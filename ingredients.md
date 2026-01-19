@@ -4,3 +4,4 @@
 * 1/2 onion
 * 1 red chili
 * milkshake
+* sugar
